@@ -1,0 +1,15 @@
+{
+  "daily_latest": "2026-11-30",
+  "monthly_first": "2025-11",
+  "monthly_last": "2026-10",
+  "window": [
+    "2026-05-08",
+    "2026-07-02"
+  ],
+  "records": 2547,
+  "addresses": 2060,
+  "peak_date": "2026-06-05",
+  "peak_events": 1114,
+  "top_n": 20,
+  "top_share_pct": 4.593639575971731
+}
